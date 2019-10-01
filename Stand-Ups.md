@@ -22,7 +22,7 @@ We decided to write down our ideas for each one, listing the features we would b
 
 ### Recipe App
 
-![Recipe App](hhttps://i.imgur.com/n0RaQmo.jpg)
+![Recipe App](https://i.imgur.com/n0RaQmo.jpg)
 
 ### Character Creator App
 
