@@ -6,6 +6,7 @@ You can navigate the Wiki, by either using the sidebar, or using the following l
 ## [Our Workflow](https://github.com/StefEmp/WhatsInTheFridge/wiki/Our-Workflow)
  * [Stand Ups](https://github.com/StefEmp/WhatsInTheFridge/wiki/Stand-Ups)
  * [Retros](https://github.com/StefEmp/WhatsInTheFridge/wiki/Retros)
+* [Project Features and Order of Implementation](https://github.com/StefEmp/WhatsInTheFridge/wiki/Project-Features-and-Order-of-Implementation)
 
 ## [Project Information](https://github.com/StefEmp/WhatsInTheFridge/wiki/Project-Information)
  * [Project Setup](https://github.com/StefEmp/WhatsInTheFridge/wiki/Project-Setup)
