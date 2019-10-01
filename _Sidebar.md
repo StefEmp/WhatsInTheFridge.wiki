@@ -8,4 +8,5 @@
 ## [Project Information](https://github.com/StefEmp/WhatsInTheFridge/wiki/Project-Information)
  * [Project Setup](https://github.com/StefEmp/WhatsInTheFridge/wiki/Project-Setup)
  * [Installing Mac OS Compiler](https://github.com/StefEmp/WhatsInTheFridge/wiki/Installing-Mac-OS-Compiler)
+
 ## [Learning the Language and Learning Process](https://github.com/StefEmp/WhatsInTheFridge/wiki/Learning-the-Language-&-Learning-Processes)
