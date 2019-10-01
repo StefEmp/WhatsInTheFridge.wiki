@@ -1,0 +1,3 @@
+## What is Visual Studio?
+
+Visual Studio, also known as Microsoft Visual Studio and VS, is an integrated development environment for Microsoft Windows. It is a tool for writing computer programs, websites, web apps, and web services. It includes a code editor, debugger, GUI design tool, and database schema designer, and supports most major revision control systems. It is available in both a free "Community" edition as well as a paid commercial version.
