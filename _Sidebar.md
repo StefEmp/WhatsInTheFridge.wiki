@@ -27,3 +27,7 @@
  * [What is Debugging?](https://github.com/StefEmp/WhatsInTheFridge/wiki/What-is-debugging%3F)
  * [What is an Interface?](https://github.com/StefEmp/WhatsInTheFridge/wiki/What-is-an-Interface%3F)
  * [What is .Net and ASP.NET?](https://github.com/StefEmp/WhatsInTheFridge/wiki/What-is-.Net-and-ASP.NET%3F)
+ * [What are Structs?](https://github.com/StefEmp/WhatsInTheFridge/wiki/What-are-Structs%3F)
+ * [What are Session Variables?](https://github.com/StefEmp/WhatsInTheFridge/wiki/What-are-session-variables%3F)
+
+## [Useful Information](https://github.com/StefEmp/WhatsInTheFridge/wiki/Useful-Information)
