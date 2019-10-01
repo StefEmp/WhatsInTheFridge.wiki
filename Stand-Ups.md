@@ -36,11 +36,11 @@ It was decided that as a group there was a preference of both the Recipe App and
 
 For the **Character Creator** we created the following MVP and 2 x 2 diagram:
 
-[Character Creator MVP](https://i.imgur.com/5lQOnus.jpg)
+![Character Creator MVP](https://i.imgur.com/5lQOnus.jpg)
 
 For the **Recipe App** we created the following MVP and 2 x 2 diagram:
 
-[Recipe MVP](https://i.imgur.com/Mk4Oz5W.jpg)
+![Recipe MVP](https://i.imgur.com/Mk4Oz5W.jpg)
 
 ## Our Conclusion
 
