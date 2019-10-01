@@ -1,0 +1,1 @@
+## Meaning of Static, Private and Public
