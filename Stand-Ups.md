@@ -18,4 +18,4 @@ We decided to write down our ideas for each one, listing the features we would b
 
 # Protest App
 
-![Protest App](https://imgur.com/DBHJy8g)
+![Protest App](https://i.imgur.com/DBHJy8g.jpg)
